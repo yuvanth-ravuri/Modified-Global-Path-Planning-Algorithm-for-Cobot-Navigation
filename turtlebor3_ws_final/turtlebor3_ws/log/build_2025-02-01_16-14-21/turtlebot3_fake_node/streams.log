@@ -1,0 +1,76 @@
+[0.010s] Invoking command in '/home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yuvanth/ros2_ws/install/turtlesim_catch_them_all:/home/yuvanth/ros2_ws/install/my_py_pkg:/home/yuvanth/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake /home/yuvanth/turtlebor3_ws/src/turtlebot3_fake_node -DCMAKE_INSTALL_PREFIX=/home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node
+[0.101s] -- The C compiler identification is GNU 11.4.0
+[0.164s] -- The CXX compiler identification is GNU 11.4.0
+[0.172s] -- Detecting C compiler ABI info
+[0.218s] -- Detecting C compiler ABI info - done
+[0.223s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.223s] -- Detecting C compile features
+[0.224s] -- Detecting C compile features - done
+[0.227s] -- Detecting CXX compiler ABI info
+[0.278s] -- Detecting CXX compiler ABI info - done
+[0.282s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.283s] -- Detecting CXX compile features
+[0.283s] -- Detecting CXX compile features - done
+[0.288s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.394s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.471s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.513s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.519s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.527s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.545s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.563s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.598s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.614s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.655s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.658s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.681s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.689s] -- Looking for pthread.h
+[0.740s] -- Looking for pthread.h - found
+[0.740s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.789s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.789s] -- Found Threads: TRUE  
+[0.823s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.839s] -- Found tf2: 0.25.8 (/opt/ros/humble/share/tf2/cmake)
+[0.849s] -- Found tf2_msgs: 0.25.8 (/opt/ros/humble/share/tf2_msgs/cmake)
+[0.884s] -- Found turtlebot3_msgs: 2.2.3 (/opt/ros/humble/share/turtlebot3_msgs/cmake)
+[0.942s] -- Configuring done
+[0.949s] -- Generating done
+[0.950s] -- Build files have been written to: /home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node
+[0.955s] Invoked command in '/home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yuvanth/ros2_ws/install/turtlesim_catch_them_all:/home/yuvanth/ros2_ws/install/my_py_pkg:/home/yuvanth/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake /home/yuvanth/turtlebor3_ws/src/turtlebot3_fake_node -DCMAKE_INSTALL_PREFIX=/home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node
+[0.957s] Invoking command in '/home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yuvanth/ros2_ws/install/turtlesim_catch_them_all:/home/yuvanth/ros2_ws/install/my_py_pkg:/home/yuvanth/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node -- -j16 -l16
+[0.988s] [ 50%] [32mBuilding CXX object CMakeFiles/turtlebot3_fake_node.dir/src/turtlebot3_fake_node.cpp.o[0m
+[7.125s] [100%] [32m[1mLinking CXX executable turtlebot3_fake_node[0m
+[7.509s] [100%] Built target turtlebot3_fake_node
+[7.518s] Invoked command in '/home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yuvanth/ros2_ws/install/turtlesim_catch_them_all:/home/yuvanth/ros2_ws/install/my_py_pkg:/home/yuvanth/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node -- -j16 -l16
+[7.545s] Invoking command in '/home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yuvanth/ros2_ws/install/turtlesim_catch_them_all:/home/yuvanth/ros2_ws/install/my_py_pkg:/home/yuvanth/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node
+[7.552s] -- Install configuration: ""
+[7.552s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/lib/turtlebot3_fake_node/turtlebot3_fake_node
+[7.555s] -- Set runtime path of "/home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/lib/turtlebot3_fake_node/turtlebot3_fake_node" to ""
+[7.555s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/launch
+[7.555s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/launch/rviz2.launch.py
+[7.555s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/launch/turtlebot3_fake_node.launch.py
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/param
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/param/waffle_pi.yaml
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/param/waffle.yaml
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/param/burger.yaml
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/include/
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/include//turtlebot3_fake_node
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/include//turtlebot3_fake_node/turtlebot3_fake_node.hpp
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/ament_index/resource_index/package_run_dependencies/turtlebot3_fake_node
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/ament_index/resource_index/parent_prefix_path/turtlebot3_fake_node
+[7.556s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/environment/ament_prefix_path.sh
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/environment/ament_prefix_path.dsv
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/environment/path.sh
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/environment/path.dsv
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/local_setup.bash
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/local_setup.sh
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/local_setup.zsh
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/local_setup.dsv
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/package.dsv
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/ament_index/resource_index/packages/turtlebot3_fake_node
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/cmake/turtlebot3_fake_nodeConfig.cmake
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/cmake/turtlebot3_fake_nodeConfig-version.cmake
+[7.557s] -- Installing: /home/yuvanth/turtlebor3_ws/install/turtlebot3_fake_node/share/turtlebot3_fake_node/package.xml
+[7.559s] Invoked command in '/home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yuvanth/ros2_ws/install/turtlesim_catch_them_all:/home/yuvanth/ros2_ws/install/my_py_pkg:/home/yuvanth/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/yuvanth/turtlebor3_ws/build/turtlebot3_fake_node
