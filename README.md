@@ -1,4 +1,4 @@
-# Elder Assistive Mobile Robot (Autonomous Navigation & Care)
+# Elder Assistive Mobile Robot 
 
 ![ROS 2](https://img.shields.io/badge/ROS2-Foxy-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-NVIDIA_Jetson_Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
